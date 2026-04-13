@@ -1,5 +1,5 @@
-public class OOPSBanner {
-    public static void main(String[] args) {
+public class OOPS_UC3 {
+   public static void main(String[] args) {
         // Each letter is 5 rows tall; we'll print row by row
         String[] row0 = {"  ***  ", "  ***  ", "***** ", "***** "}; // O O P S top row
         String[] row1 = {" *   * ", " *   * ", "*    * ", "*     "};
@@ -23,4 +23,6 @@ public class OOPSBanner {
         }
         System.out.println(line.toString());
     }
+    
 }
+ 
